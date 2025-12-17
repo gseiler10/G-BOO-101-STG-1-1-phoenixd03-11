@@ -6,6 +6,7 @@
 */
 
 #include <unistd.h>
+#include "../../includes/phoenix.h"
 #include <stdio.h>
 
 int show_number(int nb)
