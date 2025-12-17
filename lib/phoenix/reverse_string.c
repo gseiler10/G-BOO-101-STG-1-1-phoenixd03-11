@@ -5,6 +5,10 @@
 ** reverse_string
 */
 
+#include <unistd.h>
+#include "../../includes/phoenix.h"
+#include <stdio.h>
+
 int my_strlen(char const *str)
 {
     int len = 0;

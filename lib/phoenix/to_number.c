@@ -5,7 +5,11 @@
 ** to_number
 */
 
-int to_number(char const *str) 
+#include <unistd.h>
+#include "../../includes/phoenix.h"
+#include <stdio.h>
+
+int to_number(char const *str)
 {
     return 0;
 }

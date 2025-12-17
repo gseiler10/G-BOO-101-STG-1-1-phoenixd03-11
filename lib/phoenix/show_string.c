@@ -5,8 +5,9 @@
 ** show_string.c
 */
 
-#include <stdio.h>
 #include <unistd.h>
+#include "../../includes/phoenix.h"
+#include <stdio.h>
 
 int show_string(char const *str)
 {

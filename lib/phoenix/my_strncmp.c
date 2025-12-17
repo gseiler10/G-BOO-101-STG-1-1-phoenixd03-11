@@ -6,6 +6,7 @@
 */
 
 #include <unistd.h>
+#include "../../includes/phoenix.h"
 #include <stdio.h>
 
 int my_strncmp(const char *s1, const char *s2, int n)

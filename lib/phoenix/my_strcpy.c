@@ -5,6 +5,8 @@
 ** my_strcpy
 */
 
+#include <unistd.h>
+#include "../../includes/phoenix.h"
 #include <stdio.h>
 
 char *my_strcpy(char *dest, char const *src)

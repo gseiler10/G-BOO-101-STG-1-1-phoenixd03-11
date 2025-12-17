@@ -5,6 +5,10 @@
 ** my_strstr
 */
 
+#include <unistd.h>
+#include "../../includes/phoenix.h"
+#include <stdio.h>
+
 char *my_strstr(char *str, char const *to_find)
 {
     return 0;

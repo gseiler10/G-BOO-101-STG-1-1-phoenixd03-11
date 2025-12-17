@@ -24,6 +24,8 @@ all:	compilation
 compilation: $(OBJ)
 	ar rc libphoenix.a $(OBJ)
 
+$(OBJ): $(SRC)
+	epiclang -c $(SRC)
 clean:
 	rm -f $(OBJ)
 

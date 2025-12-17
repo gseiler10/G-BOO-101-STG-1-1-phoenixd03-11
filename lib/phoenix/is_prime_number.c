@@ -5,6 +5,8 @@
 ** is_prime_number
 */
 
+#include <unistd.h>
+#include "../../includes/phoenix.h"
 #include <stdio.h>
 
 int is_prime_number(int nb)
