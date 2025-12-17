@@ -12,11 +12,12 @@
 char *concat_strings(char *dest, char const *src)
 {
     char *start;
+
     start = dest;
-    while (*dest != '\0') {
+    while (*dest != '\0'){
         dest++;
     }
-    while (*src != '\0') {
+    while (*src != '\0'){
         *dest = *src;
         dest++;
         src++;
