@@ -22,12 +22,12 @@ OBJ	=	$(SRC:.c=.o)
 all:	compilation
 
 compilation: $(OBJ)
-	ar rc libmy.a $(OBJ)
+	ar rc libphoenix.a $(OBJ)
 
 clean:
 	rm -f $(OBJ)
 
 fclean:	clean
-	rm -f libmy.a
+	rm -f libphoenix.a
 
 re: fclean all
